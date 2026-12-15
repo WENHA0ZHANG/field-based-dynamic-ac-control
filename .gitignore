@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
+
+# Never publish: raw exports, follow-up (stage-2) data, device logs, local credentials
+raw/
+*-2/
+data/sensibo/
+*.env
+.env*
+aws/config_local.py
+aws/*_secrets.py

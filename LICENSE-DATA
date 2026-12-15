@@ -1,0 +1,24 @@
+Data licence
+
+The data in this repository (everything under data/ and the CSV files under docs/) are licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may copy, redistribute and adapt the data for research and other non-commercial purposes, provided you
+give appropriate credit by citing:
+
+  Wenhao Zhang, Adrian Chong, Hui Zhang, Stefano Schiavon, Clayton Miller. Field evaluation of dynamic bedroom
+  air-temperature control for sleep in real homes: implementation fidelity and exploratory sleep outcomes.
+  Building and Environment 304 (2026) 115100. https://doi.org/10.1016/j.buildenv.2026.115100
+
+and indicate if changes were made. Commercial use requires prior written permission from the authors.
+
+Additional conditions of use (participant protection; NUS-IRB-2023-1031). By using the data you agree:
+  - not to attempt to identify any participant, household or dwelling, alone or by linking the data with other
+    information;
+  - not to publish or share any information that could identify a participant;
+  - to inform the authors without delay if you become aware of any information in the data that could identify
+    a participant, and to delete any copy of that information.
+
+The code in this repository (aws/) is licensed separately under the MIT licence (see LICENSE).
