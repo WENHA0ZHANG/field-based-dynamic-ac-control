@@ -6,6 +6,8 @@ This repository contains the data and the control prototype code for the paper:
 > *Field evaluation of dynamic bedroom air-temperature control for sleep in real homes: implementation fidelity and exploratory sleep outcomes*.
 > Building and Environment 304 (2026) 115100.
 > https://doi.org/10.1016/j.buildenv.2026.115100
+>
+> Preprint (SSRN): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7729270
 
 ```
 @article{ZHANG2026115100,
